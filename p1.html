@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .main {
+            background-image: url("assets/img/bg.jpg");
+            /* imge cover inteir screen */
+            background-size: cover;
+            /*  keep image center */
+            background-position: center center;
+            /* no image repeat */
+            background-repeat: no-repeat;
+
+            height: 100vh;
+
+        }
+        
+        .main .box{
+            background-color: black;
+            height: 100%;
+            opacity: 0.2;
+            position: absolute;
+        }
+        nav{
+            height: 40px;
+            background-color: aliceblue;
+        }
+        nav .logo{
+            height: 2.5rem;
+            padding: 2rem 2rem;
+        }
+        .main .signin{
+            
+            position: relative;
+            z-index: 10;
+            display: flex;
+            justify-self: center;
+            top: 5rem;
+
+        }
+        .signin{
+            background-color: rgb(13, 13, 13);
+            height: 80vh;
+            width: 30vw;
+            color: white ;
+            position: relative;
+            z-index: 10;
+            justify-content: center;
+            opacity: 0.5;
+        }
+        .signin{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+        }
+        .signin .signin-txt{
+            height: 1rem;
+            width: 2rem;
+
+        }
+
+
+
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+        <nav>
+            <span><img class="logo" src="assets/img/logo.svg" alt=""></span>
+        </nav>
+
+        <div class="box">
+        </div>
+
+        <div class="signin">
+            <span>Sign in</span>
+            <input type="text" class="signin-txt" placeholder="Email or mobile number">
+            <input type="text" class="signin-txt" placeholder="Password">
+            <span><button class="but-signin">Sign in</button></span>
+            <span>or</span>
+            <span></span>
+        </div>
+
+    </div>
+
+    <div class="separation"></div>
+
+    </div>
+
+
+</body>
+
+</html>
